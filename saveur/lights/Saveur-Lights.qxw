@@ -488,7 +488,7 @@
                     </Appearance>
                     <Function ID="20"/>
                     <Action>Toggle</Action>
-                    <Input ID="0" Universe="1" Channel="184" LowerValue="2" UpperValue="6" LowerParams="6" UpperParams="11" MonitorParams="6"/>
+                    <Input ID="0" Universe="1" Channel="184" LowerValue="238" UpperValue="238" LowerParams="6" UpperParams="11" MonitorParams="6"/>
                 </Button>
                 <Button Caption="MH Mov 2. Forma de X" ID="3">
                     <WindowState Visible="True" X="385" Y="45" Width="360" Height="70"/>
@@ -497,7 +497,7 @@
                     </Appearance>
                     <Function ID="24"/>
                     <Action>Toggle</Action>
-                    <Input ID="0" Universe="1" Channel="185" LowerValue="2" UpperValue="6" LowerParams="6" UpperParams="11" MonitorParams="6"/>
+                    <Input ID="0" Universe="1" Channel="185" LowerValue="238" UpperValue="238" LowerParams="6" UpperParams="11" MonitorParams="6"/>
                 </Button>
                 <Button Caption="MH Fijo 1. Centro" ID="2">
                     <WindowState Visible="True" X="15" Y="130" Width="235" Height="70"/>
@@ -506,7 +506,7 @@
                     </Appearance>
                     <Function ID="21"/>
                     <Action>Toggle</Action>
-                    <Input ID="0" Universe="1" Channel="176" LowerValue="2" UpperValue="6" LowerParams="6" UpperParams="11" MonitorParams="6"/>
+                    <Input ID="0" Universe="1" Channel="176" LowerValue="6" UpperValue="6" LowerParams="6" UpperParams="11" MonitorParams="6"/>
                 </Button>
                 <Button Caption="MH Fijo 2. Cruzado (X)" ID="11">
                     <WindowState Visible="True" X="262" Y="130" Width="235" Height="70"/>
@@ -515,7 +515,7 @@
                     </Appearance>
                     <Function ID="37"/>
                     <Action>Toggle</Action>
-                    <Input ID="0" Universe="1" Channel="177" LowerValue="2" UpperValue="6" LowerParams="6" UpperParams="11" MonitorParams="6"/>
+                    <Input ID="0" Universe="1" Channel="177" LowerValue="6" UpperValue="6" LowerParams="6" UpperParams="11" MonitorParams="6"/>
                 </Button>
                 <Button Caption="MH Fijo 3. Otro Lugar" ID="4">
                     <WindowState Visible="True" X="510" Y="130" Width="235" Height="70"/>
@@ -524,7 +524,7 @@
                     </Appearance>
                     <Function ID="25"/>
                     <Action>Toggle</Action>
-                    <Input ID="0" Universe="1" Channel="178" LowerValue="2" UpperValue="6" LowerParams="6" UpperParams="11" MonitorParams="6"/>
+                    <Input ID="0" Universe="1" Channel="178" LowerValue="6" UpperValue="6" LowerParams="6" UpperParams="11" MonitorParams="6"/>
                 </Button>
             </SoloFrame>
             <SoloFrame Caption="Colores Fijos y Strobe" ID="5">
@@ -541,7 +541,7 @@
                     </Appearance>
                     <Function ID="0"/>
                     <Action>Toggle</Action>
-                    <Input ID="0" Universe="1" Channel="168" LowerValue="12" UpperValue="10" LowerParams="6" UpperParams="11" MonitorParams="6"/>
+                    <Input ID="0" Universe="1" Channel="168" LowerValue="10" UpperValue="10" LowerParams="6" UpperParams="8" MonitorParams="6"/>
                 </Button>
                 <Button Caption="Verde" ID="13">
                     <WindowState Visible="True" X="138" Y="45" Width="115" Height="65"/>
@@ -550,7 +550,7 @@
                     </Appearance>
                     <Function ID="1"/>
                     <Action>Toggle</Action>
-                    <Input ID="0" Universe="1" Channel="169" LowerValue="44" UpperValue="42" LowerParams="6" UpperParams="11" MonitorParams="6"/>
+                    <Input ID="0" Universe="1" Channel="169" LowerValue="42" UpperValue="42" LowerParams="6" UpperParams="8" MonitorParams="6"/>
                 </Button>
                 <Button Caption="Azul" ID="14">
                     <WindowState Visible="True" X="261" Y="45" Width="115" Height="65"/>
@@ -559,7 +559,7 @@
                     </Appearance>
                     <Function ID="2"/>
                     <Action>Toggle</Action>
-                    <Input ID="0" Universe="1" Channel="170" LowerValue="92" UpperValue="90" LowerParams="6" UpperParams="11" MonitorParams="6"/>
+                    <Input ID="0" Universe="1" Channel="170" LowerValue="90" UpperValue="90" LowerParams="6" UpperParams="8" MonitorParams="6"/>
                 </Button>
                 <Button Caption="Naranja" ID="15">
                     <WindowState Visible="True" X="384" Y="45" Width="115" Height="65"/>
@@ -568,7 +568,7 @@
                     </Appearance>
                     <Function ID="30"/>
                     <Action>Toggle</Action>
-                    <Input ID="0" Universe="1" Channel="171" LowerValue="20" UpperValue="18" LowerParams="6" UpperParams="11" MonitorParams="6"/>
+                    <Input ID="0" Universe="1" Channel="171" LowerValue="18" UpperValue="18" LowerParams="6" UpperParams="8" MonitorParams="6"/>
                 </Button>
                 <Button Caption="Rosa" ID="16">
                     <WindowState Visible="True" X="507" Y="45" Width="115" Height="65"/>
@@ -577,7 +577,7 @@
                     </Appearance>
                     <Function ID="31"/>
                     <Action>Toggle</Action>
-                    <Input ID="0" Universe="1" Channel="172" LowerValue="116" UpperValue="190" LowerParams="6" UpperParams="11" MonitorParams="6"/>
+                    <Input ID="0" Universe="1" Channel="172" LowerValue="190" UpperValue="190" LowerParams="6" UpperParams="8" MonitorParams="6"/>
                 </Button>
                 <Button Caption="Amarillo" ID="17">
                     <WindowState Visible="True" X="630" Y="45" Width="115" Height="65"/>
@@ -586,7 +586,7 @@
                     </Appearance>
                     <Function ID="32"/>
                     <Action>Toggle</Action>
-                    <Input ID="0" Universe="1" Channel="173" LowerValue="28" UpperValue="26" LowerParams="6" UpperParams="11" MonitorParams="6"/>
+                    <Input ID="0" Universe="1" Channel="173" LowerValue="26" UpperValue="26" LowerParams="6" UpperParams="8" MonitorParams="6"/>
                 </Button>
                 <Button Caption="Violeta" ID="6">
                     <WindowState Visible="True" X="15" Y="125" Width="175" Height="65"/>
@@ -595,25 +595,25 @@
                     </Appearance>
                     <Function ID="3"/>
                     <Action>Toggle</Action>
-                    <Input ID="0" Universe="1" Channel="174" LowerValue="100" UpperValue="98" LowerParams="6" UpperParams="11" MonitorParams="6"/>
+                    <Input ID="0" Universe="1" Channel="174" LowerValue="98" UpperValue="98" LowerParams="6" UpperParams="8" MonitorParams="6"/>
                 </Button>
                 <Button Caption="Strobe Lento" ID="18">
                     <WindowState Visible="True" X="200" Y="125" Width="175" Height="65"/>
                     <Function ID="33"/>
                     <Action>Toggle</Action>
-                    <Input ID="0" Universe="1" Channel="160" LowerValue="2" UpperValue="16" LowerParams="6" UpperParams="11" MonitorParams="6"/>
+                    <Input ID="0" Universe="1" Channel="160" LowerValue="3" UpperValue="6" LowerParams="6" UpperParams="13" MonitorParams="6"/>
                 </Button>
                 <Button Caption="Strobe Medio" ID="19">
                     <WindowState Visible="True" X="385" Y="125" Width="175" Height="65"/>
                     <Function ID="34"/>
                     <Action>Toggle</Action>
-                    <Input ID="0" Universe="1" Channel="161" LowerValue="2" UpperValue="8" LowerParams="6" UpperParams="11" MonitorParams="6"/>
+                    <Input ID="0" Universe="1" Channel="161" LowerValue="4" UpperValue="6" LowerParams="6" UpperParams="12" MonitorParams="6"/>
                 </Button>
                 <Button Caption="Strobe Rapido" ID="20">
                     <WindowState Visible="True" X="570" Y="125" Width="175" Height="65"/>
                     <Function ID="35"/>
                     <Action>Toggle</Action>
-                    <Input ID="0" Universe="1" Channel="162" LowerValue="2" UpperValue="6" LowerParams="6" UpperParams="11" MonitorParams="6"/>
+                    <Input ID="0" Universe="1" Channel="162" LowerValue="6" UpperValue="6" LowerParams="6" UpperParams="11" MonitorParams="6"/>
                 </Button>
                 <Button Caption="BLACKOUT TOTAL" ID="21">
                     <WindowState Visible="True" X="15" Y="205" Width="730" Height="65"/>
@@ -622,7 +622,7 @@
                     </Appearance>
                     <Function ID="36"/>
                     <Action>Toggle</Action>
-                    <Input ID="0" Universe="1" Channel="167" LowerValue="14" UpperValue="10" LowerParams="6" UpperParams="11" MonitorParams="6"/>
+                    <Input ID="0" Universe="1" Channel="167" LowerValue="240" UpperValue="240" LowerParams="6" UpperParams="11" MonitorParams="6"/>
                 </Button>
             </SoloFrame>
             <SoloFrame Caption="Animaciones y Chasers" ID="22">
@@ -636,25 +636,25 @@
                     <WindowState Visible="True" X="15" Y="45" Width="390" Height="95"/>
                     <Function ID="6"/>
                     <Action>Toggle</Action>
-                    <Input ID="0" Universe="1" Channel="152" LowerValue="4" UpperValue="156" LowerParams="6" UpperParams="11" MonitorParams="6"/>
+                    <Input ID="0" Universe="1" Channel="152" LowerValue="156" UpperValue="156" LowerParams="6" UpperParams="14" MonitorParams="6"/>
                 </Button>
                 <Button Caption="Anim 2. Columnas - Chase" ID="8">
                     <WindowState Visible="True" X="15" Y="155" Width="390" Height="95"/>
                     <Function ID="13"/>
                     <Action>Toggle</Action>
-                    <Input ID="0" Universe="1" Channel="153" LowerValue="4" UpperValue="156" LowerParams="6" UpperParams="11" MonitorParams="6"/>
+                    <Input ID="0" Universe="1" Channel="153" LowerValue="154" UpperValue="154" LowerParams="6" UpperParams="14" MonitorParams="6"/>
                 </Button>
                 <Button Caption="Anim 3. Strobe - Jueguito (Sync/Alt)" ID="9">
                     <WindowState Visible="True" X="15" Y="265" Width="390" Height="95"/>
                     <Function ID="17"/>
                     <Action>Toggle</Action>
-                    <Input ID="0" Universe="1" Channel="154" LowerValue="4" UpperValue="106" LowerParams="6" UpperParams="11" MonitorParams="6"/>
+                    <Input ID="0" Universe="1" Channel="154" LowerValue="106" UpperValue="106" LowerParams="6" UpperParams="14" MonitorParams="6"/>
                 </Button>
                 <Button Caption="Anim 4. Test Completo" ID="10">
                     <WindowState Visible="True" X="15" Y="375" Width="390" Height="95"/>
                     <Function ID="29"/>
                     <Action>Toggle</Action>
-                    <Input ID="0" Universe="1" Channel="155" LowerValue="4" UpperValue="42" LowerParams="6" UpperParams="11" MonitorParams="6"/>
+                    <Input ID="0" Universe="1" Channel="155" LowerValue="218" UpperValue="218" LowerParams="6" UpperParams="14" MonitorParams="6"/>
                 </Button>
             </SoloFrame>
         </Frame>
