@@ -1,0 +1,134 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE FixtureDefinition>
+<FixtureDefinition xmlns="http://www.qlcplus.org/FixtureDefinition">
+ <Creator>
+  <Name>Q Light Controller Plus</Name>
+  <Version>4.14.3</Version>
+  <Author>Saveur custom profile</Author>
+ </Creator>
+ <Manufacturer>Saveur Custom</Manufacturer>
+ <Model>Moving Head 16CH (Saveur)</Model>
+ <Type>Moving Head</Type>
+ <Channel Name="Movimiento X" Preset="PositionPan" Default="127">
+  <Group Byte="0">Pan</Group>
+ </Channel>
+ <Channel Name="Pan Fine" Preset="PositionPanFine" Default="0">
+  <Group Byte="1">Pan</Group>
+ </Channel>
+ <Channel Name="Movimiento Y" Preset="PositionTilt" Default="127">
+  <Group Byte="0">Tilt</Group>
+ </Channel>
+ <Channel Name="Tilt Fine" Preset="PositionTiltFine" Default="0">
+  <Group Byte="1">Tilt</Group>
+ </Channel>
+ <Channel Name="Velocidad Macro Mov" Default="0">
+  <Group Byte="0">Speed</Group>
+  <Capability Min="0" Max="200">Velocidad normal (sin freno)</Capability>
+  <Capability Min="201" Max="255">Freno progresivo (mas alto = mas lento)</Capability>
+ </Channel>
+ <Channel Name="Intensidad" Preset="IntensityMasterDimmer" Default="255">
+  <Group Byte="0">Intensity</Group>
+ </Channel>
+ <Channel Name="Strobe" Preset="ShutterStrobeSlowFast" Default="0">
+  <Group Byte="0">Shutter</Group>
+ </Channel>
+ <Channel Name="Rueda de Color" Default="0">
+  <Group Byte="0">Colour</Group>
+  <Capability Min="0" Max="9" Preset="ColorMacro" Res1="#ffffff">Blanco</Capability>
+  <Capability Min="10" Max="19" Preset="ColorMacro" Res1="#ff0000">Rojo</Capability>
+  <Capability Min="20" Max="29" Preset="ColorMacro" Res1="#ff8000">Naranja</Capability>
+  <Capability Min="30" Max="39" Preset="ColorMacro" Res1="#ffff00">Amarillo</Capability>
+  <Capability Min="40" Max="49" Preset="ColorMacro" Res1="#00ff00">Verde</Capability>
+  <Capability Min="50" Max="59" Preset="ColorMacro" Res1="#0000ff">Azul</Capability>
+  <Capability Min="60" Max="69" Preset="ColorMacro" Res1="#8000ff">Violeta</Capability>
+  <Capability Min="70" Max="79" Preset="ColorMacro" Res1="#00ffff">Celeste</Capability>
+  <Capability Min="80" Max="89" Preset="ColorDoubleMacro" Res1="#8000ff" Res2="#00ffff">Violeta / Celeste</Capability>
+  <Capability Min="90" Max="99" Preset="ColorDoubleMacro" Res1="#8000ff" Res2="#0000ff">Violeta / Azul</Capability>
+  <Capability Min="100" Max="109" Preset="ColorDoubleMacro" Res1="#0000ff" Res2="#00ff00">Azul / Verde</Capability>
+  <Capability Min="110" Max="119" Preset="ColorDoubleMacro" Res1="#0000ff" Res2="#ffff00">Azul / Amarillo</Capability>
+  <Capability Min="120" Max="129" Preset="ColorDoubleMacro" Res1="#ffff00" Res2="#ff8000">Amarillo / Naranja</Capability>
+  <Capability Min="130" Max="139" Preset="ColorDoubleMacro" Res1="#ff8000" Res2="#ff0000">Naranja / Rojo</Capability>
+  <Capability Min="140" Max="255">Loop colores y formas (lento a rapido)</Capability>
+ </Channel>
+ <Channel Name="Gobos (Figuras)" Default="0">
+  <Group Byte="0">Gobo</Group>
+  <Capability Min="0" Max="9">Sin figura (Abierto)</Capability>
+  <Capability Min="10" Max="18">Figura 1 (Fija)</Capability>
+  <Capability Min="19" Max="26">Figura 2 (Fija)</Capability>
+  <Capability Min="27" Max="35">Figura 3 (Fija)</Capability>
+  <Capability Min="36" Max="43">Figura 4 (Fija)</Capability>
+  <Capability Min="44" Max="52">Figura 5 (Fija)</Capability>
+  <Capability Min="53" Max="60">Figura 6 (Fija)</Capability>
+  <Capability Min="61" Max="69">Figura 7 (Fija)</Capability>
+  <Capability Min="70" Max="96">Figura 1 + Shake (lento a rapido)</Capability>
+  <Capability Min="97" Max="122">Figura 2 + Shake (lento a rapido)</Capability>
+  <Capability Min="123" Max="149">Figura 3 + Shake (lento a rapido)</Capability>
+  <Capability Min="150" Max="175">Figura 4 + Shake (lento a rapido)</Capability>
+  <Capability Min="176" Max="202">Figura 5 + Shake (lento a rapido)</Capability>
+  <Capability Min="203" Max="228">Figura 6 + Shake (lento a rapido)</Capability>
+  <Capability Min="229" Max="255">Figura 7 + Shake (lento a rapido)</Capability>
+ </Channel>
+ <Channel Name="Aro LED - Color / Animacion" Default="0">
+  <Group Byte="0">Effect</Group>
+  <Capability Min="0" Max="9">Apagado</Capability>
+  <Capability Min="10" Max="16">Rojo</Capability>
+  <Capability Min="17" Max="23">Verde</Capability>
+  <Capability Min="24" Max="30">Azul</Capability>
+  <Capability Min="31" Max="37">Amarillo</Capability>
+  <Capability Min="38" Max="44">Rosa</Capability>
+  <Capability Min="45" Max="51">Celeste</Capability>
+  <Capability Min="52" Max="59">Blanco</Capability>
+  <Capability Min="60" Max="99">Color fijo (habilita sectores en CH11)</Capability>
+  <Capability Min="100" Max="139">Cruzado alternado (habilita vel en CH11)</Capability>
+  <Capability Min="140" Max="255">Animaciones RGB aro LED</Capability>
+ </Channel>
+ <Channel Name="Aro LED - Sectores / Velocidad" Default="0">
+  <Group Byte="0">Effect</Group>
+  <Capability Min="0" Max="63">Sector 1 (Arriba Izq) / Velocidad 1</Capability>
+  <Capability Min="64" Max="127">Sector 2 (Abajo Izq) / Velocidad 2</Capability>
+  <Capability Min="128" Max="191">Sector 3 (Abajo Der) / Velocidad 3</Capability>
+  <Capability Min="192" Max="255">Sector 4 (Arriba Der) / Velocidad 4</Capability>
+ </Channel>
+ <Channel Name="Auto Show (Todo Loco)" Default="0">
+  <Group Byte="0">Maintenance</Group>
+  <Capability Min="0" Max="59">Desactivado (Manual)</Capability>
+  <Capability Min="60" Max="255">Auto aleatorio total (rapido a lento)</Capability>
+ </Channel>
+ <Channel Name="Macro Pan/Tilt (Modo Fiesta)" Default="0">
+  <Group Byte="0">Effect</Group>
+  <Capability Min="0" Max="19">Desactivado (Control por CH1 y CH3)</Capability>
+  <Capability Min="20" Max="99">Giro 360 en X (CH1 limita rango)</Capability>
+  <Capability Min="100" Max="199">Giro 180 en Y (CH3 limita rango)</Capability>
+  <Capability Min="200" Max="255">Modo Fiesta (X e Y libre)</Capability>
+ </Channel>
+ <Channel Name="Canal 14 (sin identificar)" Default="0">
+  <Group Byte="0">Nothing</Group>
+  <Capability Min="0" Max="255">DMX value 0-255</Capability>
+ </Channel>
+ <Channel Name="Canal 15 (sin identificar)" Default="0">
+  <Group Byte="0">Nothing</Group>
+  <Capability Min="0" Max="255">DMX value 0-255</Capability>
+ </Channel>
+ <Channel Name="Canal 16 (sin identificar)" Default="0">
+  <Group Byte="0">Nothing</Group>
+  <Capability Min="0" Max="255">DMX value 0-255</Capability>
+ </Channel>
+ <Mode Name="16 canales">
+  <Channel>Movimiento X</Channel>
+  <Channel>Pan Fine</Channel>
+  <Channel>Movimiento Y</Channel>
+  <Channel>Tilt Fine</Channel>
+  <Channel>Velocidad Macro Mov</Channel>
+  <Channel>Intensidad</Channel>
+  <Channel>Strobe</Channel>
+  <Channel>Rueda de Color</Channel>
+  <Channel>Gobos (Figuras)</Channel>
+  <Channel>Aro LED - Color / Animacion</Channel>
+  <Channel>Aro LED - Sectores / Velocidad</Channel>
+  <Channel>Auto Show (Todo Loco)</Channel>
+  <Channel>Macro Pan/Tilt (Modo Fiesta)</Channel>
+  <Channel>Canal 14 (sin identificar)</Channel>
+  <Channel>Canal 15 (sin identificar)</Channel>
+  <Channel>Canal 16 (sin identificar)</Channel>
+ </Mode>
+</FixtureDefinition>

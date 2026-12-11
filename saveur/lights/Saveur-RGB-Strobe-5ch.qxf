@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE FixtureDefinition>
+<FixtureDefinition xmlns="http://www.qlcplus.org/FixtureDefinition">
+ <Creator>
+  <Name>Q Light Controller Plus</Name>
+  <Version>4.14.3</Version>
+  <Author>Saveur custom test profile</Author>
+ </Creator>
+ <Manufacturer>Saveur Custom</Manufacturer>
+ <Model>RGB + Strobe 5CH (Saveur)</Model>
+ <Type>Color Changer</Type>
+ <Channel Name="Intensidad" Preset="IntensityMasterDimmer" Default="255">
+  <Group Byte="0">Intensity</Group>
+ </Channel>
+ <Channel Name="Rojo" Preset="IntensityRed" Default="0">
+  <Group Byte="0">ColorRGBMixer</Group>
+ </Channel>
+ <Channel Name="Verde" Preset="IntensityGreen" Default="0">
+  <Group Byte="0">ColorRGBMixer</Group>
+ </Channel>
+ <Channel Name="Azul" Preset="IntensityBlue" Default="0">
+  <Group Byte="0">ColorRGBMixer</Group>
+ </Channel>
+ <Channel Name="Strobe" Preset="ShutterStrobeSlowFast" Default="0">
+  <Group Byte="0">ShutterStrobeSlowFast</Group>
+ </Channel>
+ <Mode Name="5 canales">
+  <Channel>Intensidad</Channel>
+  <Channel>Rojo</Channel>
+  <Channel>Verde</Channel>
+  <Channel>Azul</Channel>
+  <Channel>Strobe</Channel>
+ </Mode>
+</FixtureDefinition>
