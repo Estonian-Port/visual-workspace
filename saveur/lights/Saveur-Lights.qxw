@@ -282,8 +282,8 @@
   </Function>
   <Function ID="21" Type="Scene" Name="MH Posicion - Centro">
    <Speed FadeIn="1200" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">0,145,1,0,2,95,3,0,5,255,6,255,7,0,11,0,12,0</FixtureVal>
-   <FixtureVal ID="1">0,110,1,0,2,95,3,0,5,255,6,255,7,0,11,0,12,0</FixtureVal>
+   <FixtureVal ID="0">0,120,1,0,2,75,3,0,5,255,6,255,7,0,11,0,12,0</FixtureVal>
+   <FixtureVal ID="1">0,70,1,0,2,50,3,0,5,255,6,255,7,0,11,0,12,0</FixtureVal>
   </Function>
   <Function ID="22" Type="Scene" Name="MH Posicion - X Abierta">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -303,10 +303,10 @@
    <Step Number="0" FadeIn="0" Hold="1800" FadeOut="0">22</Step>
    <Step Number="1" FadeIn="0" Hold="1800" FadeOut="0">23</Step>
   </Function>
-  <Function ID="25" Type="Scene" Name="MH Posicion - Otro Lugar">
+  <Function ID="25" Type="Scene" Name="MH Posicion - Escalera">
    <Speed FadeIn="1200" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">0,210,1,0,2,140,3,0,5,255,6,255,7,0,11,0,12,0</FixtureVal>
-   <FixtureVal ID="1">0,200,1,0,2,140,3,0,5,255,6,255,7,0,11,0,12,0</FixtureVal>
+   <FixtureVal ID="0">0,60,1,0,2,215,3,0,5,255,6,255,7,0,11,0,12,0</FixtureVal>
+   <FixtureVal ID="1">0,162,1,0,2,210,3,0,5,255,6,255,7,0,11,0,12,0</FixtureVal>
   </Function>
   <Function ID="26" Type="Scene" Name="Alternado Pista Violeta / Col Cian">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -378,33 +378,39 @@
   </Function>
   <Function ID="33" Type="Scene" Name="Strobe - Lento">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="2">0,255,1,255,2,255,3,255,4,80</FixtureVal>
-   <FixtureVal ID="3">0,255,1,255,2,255,3,255,4,80</FixtureVal>
-   <FixtureVal ID="4">0,255,1,255,2,255,3,255,4,80</FixtureVal>
-   <FixtureVal ID="5">0,255,1,255,2,255,3,255,4,80</FixtureVal>
-   <FixtureVal ID="6">0,255,1,255,2,255,3,255,4,80</FixtureVal>
-   <FixtureVal ID="7">0,255,1,255,2,255,3,255,4,80</FixtureVal>
-   <FixtureVal ID="8">0,255,1,255,2,255,3,255,4,80</FixtureVal>
+   <FixtureVal ID="0">0,0,1,0,2,0,3,0,4,205,5,255,6,150,7,0,8,0,11,0,12,215</FixtureVal>
+   <FixtureVal ID="1">0,0,1,0,2,0,3,0,4,205,5,255,6,150,7,0,8,0,11,0,12,215</FixtureVal>
+   <FixtureVal ID="2">0,255,1,255,2,255,3,255,4,150</FixtureVal>
+   <FixtureVal ID="3">0,255,1,255,2,255,3,255,4,150</FixtureVal>
+   <FixtureVal ID="4">0,0,1,0,2,0,3,0,4,0</FixtureVal>
+   <FixtureVal ID="5">0,0,1,0,2,0,3,0,4,0</FixtureVal>
+   <FixtureVal ID="6">0,0,1,0,2,0,3,0,4,0</FixtureVal>
+   <FixtureVal ID="7">0,0,1,0,2,0,3,0,4,0</FixtureVal>
+   <FixtureVal ID="8">0,0,1,0,2,0,3,0,4,0</FixtureVal>
   </Function>
   <Function ID="34" Type="Scene" Name="Strobe - Medio">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="2">0,255,1,255,2,255,3,255,4,160</FixtureVal>
-   <FixtureVal ID="3">0,255,1,255,2,255,3,255,4,160</FixtureVal>
-   <FixtureVal ID="4">0,255,1,255,2,255,3,255,4,160</FixtureVal>
-   <FixtureVal ID="5">0,255,1,255,2,255,3,255,4,160</FixtureVal>
-   <FixtureVal ID="6">0,255,1,255,2,255,3,255,4,160</FixtureVal>
-   <FixtureVal ID="7">0,255,1,255,2,255,3,255,4,160</FixtureVal>
-   <FixtureVal ID="8">0,255,1,255,2,255,3,255,4,160</FixtureVal>
+   <FixtureVal ID="0">0,0,1,0,2,0,3,0,4,205,5,255,6,200,7,0,8,0,11,0,12,215</FixtureVal>
+   <FixtureVal ID="1">0,0,1,0,2,0,3,0,4,205,5,255,6,200,7,0,8,0,11,0,12,215</FixtureVal>
+   <FixtureVal ID="2">0,255,1,255,2,255,3,255,4,200</FixtureVal>
+   <FixtureVal ID="3">0,255,1,255,2,255,3,255,4,200</FixtureVal>
+   <FixtureVal ID="4">0,0,1,0,2,0,3,0,4,0</FixtureVal>
+   <FixtureVal ID="5">0,0,1,0,2,0,3,0,4,0</FixtureVal>
+   <FixtureVal ID="6">0,0,1,0,2,0,3,0,4,0</FixtureVal>
+   <FixtureVal ID="7">0,0,1,0,2,0,3,0,4,0</FixtureVal>
+   <FixtureVal ID="8">0,0,1,0,2,0,3,0,4,0</FixtureVal>
   </Function>
   <Function ID="35" Type="Scene" Name="Strobe - Rapido">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="2">0,255,1,255,2,255,3,255,4,240</FixtureVal>
-   <FixtureVal ID="3">0,255,1,255,2,255,3,255,4,240</FixtureVal>
-   <FixtureVal ID="4">0,255,1,255,2,255,3,255,4,240</FixtureVal>
-   <FixtureVal ID="5">0,255,1,255,2,255,3,255,4,240</FixtureVal>
-   <FixtureVal ID="6">0,255,1,255,2,255,3,255,4,240</FixtureVal>
-   <FixtureVal ID="7">0,255,1,255,2,255,3,255,4,240</FixtureVal>
-   <FixtureVal ID="8">0,255,1,255,2,255,3,255,4,240</FixtureVal>
+   <FixtureVal ID="0">0,0,1,0,2,0,3,0,4,205,5,255,6,250,7,0,8,0,11,0,12,215</FixtureVal>
+   <FixtureVal ID="1">0,0,1,0,2,0,3,0,4,205,5,255,6,250,7,0,8,0,11,0,12,215</FixtureVal>
+   <FixtureVal ID="2">0,255,1,255,2,255,3,255,4,250</FixtureVal>
+   <FixtureVal ID="3">0,255,1,255,2,255,3,255,4,250</FixtureVal>
+   <FixtureVal ID="4">0,0,1,0,2,0,3,0,4,0</FixtureVal>
+   <FixtureVal ID="5">0,0,1,0,2,0,3,0,4,0</FixtureVal>
+   <FixtureVal ID="6">0,0,1,0,2,0,3,0,4,0</FixtureVal>
+   <FixtureVal ID="7">0,0,1,0,2,0,3,0,4,0</FixtureVal>
+   <FixtureVal ID="8">0,0,1,0,2,0,3,0,4,0</FixtureVal>
   </Function>
   <Function ID="36" Type="Scene" Name="Blackout Total">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -418,10 +424,20 @@
    <FixtureVal ID="7">0,0,1,0,2,0,3,0,4,0</FixtureVal>
    <FixtureVal ID="8">0,0,1,0,2,0,3,0,4,0</FixtureVal>
   </Function>
-  <Function ID="37" Type="Scene" Name="MH Posicion - X Fija">
+  <Function ID="37" Type="Scene" Name="MH Posicion - Candy">
    <Speed FadeIn="1200" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">0,182,1,0,2,95,3,0,5,255,6,255,7,0,11,0,12,0</FixtureVal>
-   <FixtureVal ID="1">0,72,1,0,2,95,3,0,5,255,6,255,7,0,11,0,12,0</FixtureVal>
+   <FixtureVal ID="0">0,100,1,0,2,40,3,0,5,255,6,255,7,0,11,0,12,0</FixtureVal>
+   <FixtureVal ID="1">0,30,1,0,2,40,3,0,5,255,6,255,7,0,11,0,12,0</FixtureVal>
+  </Function>
+  <Function ID="38" Type="Scene" Name="Todo Encendido - Blanco Violetado">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="2">0,153,1,220,2,160,3,255,4,0</FixtureVal>
+   <FixtureVal ID="3">0,153,1,220,2,160,3,255,4,0</FixtureVal>
+   <FixtureVal ID="4">0,255,1,220,2,160,3,255,4,0</FixtureVal>
+   <FixtureVal ID="5">0,255,1,220,2,160,3,255,4,0</FixtureVal>
+   <FixtureVal ID="6">0,255,1,220,2,160,3,255,4,0</FixtureVal>
+   <FixtureVal ID="7">0,255,1,220,2,160,3,255,4,0</FixtureVal>
+   <FixtureVal ID="8">0,255,1,220,2,160,3,255,4,0</FixtureVal>
   </Function>
   <Monitor DisplayMode="0" ShowLabels="0">
    <Font>Arial,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
@@ -506,7 +522,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="1" Channel="176" LowerValue="6" UpperValue="6" LowerParams="6" UpperParams="11" MonitorParams="6"/>
     </Button>
-    <Button Caption="MH Fijo 2. Cruzado (X)" ID="11" Icon="">
+    <Button Caption="MH Fijo 2. Candy" ID="11" Icon="">
      <WindowState Visible="True" X="262" Y="130" Width="235" Height="70"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -520,7 +536,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="1" Channel="177" LowerValue="6" UpperValue="6" LowerParams="6" UpperParams="11" MonitorParams="6"/>
     </Button>
-    <Button Caption="MH Fijo 3. Otro Lugar" ID="4" Icon="">
+    <Button Caption="MH Fijo 3. Escalera" ID="4" Icon="">
      <WindowState Visible="True" X="510" Y="130" Width="235" Height="70"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -636,7 +652,7 @@
      <Input Universe="1" Channel="173" LowerValue="26" UpperValue="26" LowerParams="6" UpperParams="8" MonitorParams="6"/>
     </Button>
     <Button Caption="Violeta" ID="6" Icon="">
-     <WindowState Visible="True" X="15" Y="125" Width="175" Height="65"/>
+     <WindowState Visible="True" X="15" Y="125" Width="140" Height="65"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -649,8 +665,22 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="1" Channel="174" LowerValue="98" UpperValue="98" LowerParams="6" UpperParams="8" MonitorParams="6"/>
     </Button>
+    <Button Caption="Blanco Violetado" ID="23" Icon="">
+     <WindowState Visible="True" X="163" Y="125" Width="140" Height="65"/>
+     <Appearance>
+      <FrameStyle>None</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>4292133119</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="38"/>
+     <Action>Toggle</Action>
+     <Intensity Adjust="False">100</Intensity>
+     <Input Universe="1" Channel="175" LowerValue="6" UpperValue="6" LowerParams="6" UpperParams="8" MonitorParams="6"/>
+    </Button>
     <Button Caption="Strobe Lento" ID="18" Icon="">
-     <WindowState Visible="True" X="200" Y="125" Width="175" Height="65"/>
+     <WindowState Visible="True" X="311" Y="125" Width="140" Height="65"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -664,7 +694,7 @@
      <Input Universe="1" Channel="160" LowerValue="3" UpperValue="6" LowerParams="6" UpperParams="13" MonitorParams="6"/>
     </Button>
     <Button Caption="Strobe Medio" ID="19" Icon="">
-     <WindowState Visible="True" X="385" Y="125" Width="175" Height="65"/>
+     <WindowState Visible="True" X="459" Y="125" Width="140" Height="65"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -678,7 +708,7 @@
      <Input Universe="1" Channel="161" LowerValue="4" UpperValue="6" LowerParams="6" UpperParams="12" MonitorParams="6"/>
     </Button>
     <Button Caption="Strobe Rapido" ID="20" Icon="">
-     <WindowState Visible="True" X="570" Y="125" Width="175" Height="65"/>
+     <WindowState Visible="True" X="607" Y="125" Width="138" Height="65"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
